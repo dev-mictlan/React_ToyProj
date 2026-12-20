@@ -1,1 +1,7 @@
-# React_ToyProj
+## React_ToyProj
+
+# 가계부
+
+- 입력하기
+- 월별 입출력 모아보기
+- 카테고리 정리

@@ -1,0 +1,35 @@
+{
+  "name": "react_toyproj",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/dev-mictlan/React_ToyProj#readme",
+  "bugs": {
+    "url": "https://github.com/dev-mictlan/React_ToyProj/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-mictlan/React_ToyProj.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}
